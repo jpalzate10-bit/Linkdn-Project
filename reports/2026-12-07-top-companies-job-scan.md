@@ -216,11 +216,20 @@ Add to this the LinkedIn-recommended roles rated High in section 3b: Mastercard 
 | Alegra | Senior PM; Product Leader Nómina & POS; PM POS; Head of Product (8+ yrs). 40+ remote AI-first roles opened in 2026. | High | https://jobs.alegra.com |
 | Platzi | Growth Product Manager (mainly Mexico City); PM mobile apps (remote). | Medium | https://apply.workable.com/platzi/ |
 
-### 5e. Energy, oil and gas, utilities, mining, industry (partial)
+### 5e. Energy, oil and gas, utilities, mining, industry
 
-The agent assigned to this sector stopped at a permission prompt and did not finish. A direct check from this session of the Elempleo and Magneto pages for Grupo Energía Bogotá, Vanti, Isagen, ISA and Terpel found only finance, compliance, maintenance, marketing and field roles, nothing in product or digital transformation. Ecopetrol, EPM, ISA, Enel, Grupo Argos, Celsia, Cementos Argos and Promigas publish on their own portals, which this session's network could not open, so they are unverified rather than empty. In past years these companies have posted "Líder de Transformación Digital", "Product Owner" and "Gerente de Producto Digital" roles, mostly in Medellín (EPM, Argos, Celsia, ISA) rather than Bogotá.
+Scanned 18 companies on their own portals where reachable (Ecopetrol, ISA, Terpel, Promigas, Enel, Cerrejón, SOMOS Grupo EPM) and otherwise via Elempleo, Magneto and LinkedIn company pages. Grupo Argos/Celsia, EPM's main portal, Drummond, Frontera, Afinia, Air-e, Tecnoglass and Carvajal could not be opened directly, so their "none found" rests on job boards and LinkedIn only. This sector is hiring operations, cybersecurity and engineering profiles, not product managers.
 
-Companies in the top 50 with no plausible product role for this profile and not scanned further: Reficar, Drummond, Chevron, Cerrejón, Biomax, Distracom, Kopps Commercial, Metro Línea 1, Indega, Afinia, Mutual Ser, Celsia S.A. holding. Cenit, Ocensa, Primax, Grupo Bios, Colanta and Cruz Verde were checked and are in 5f.
+| Company (rank) | What is open | Fit | Notes |
+|---|---|---|---|
+| Enel Colombia (#11) | Senior de Integración y Soluciones Digitales (Bogotá, hybrid, indefinite, COP 6-8M, ~30 Nov 2026; leads digital platforms, GenAI and automation valued, but asks a systems-engineering degree and API/ITIL skills); Profesional Senior Análisis de Datos, Enel Grids (~16 Nov, analyst IC); Profesional Senior Factoría Adopción Digital (11-month contract). | Medium | https://www.elempleo.com/co/ofertas-empleo/enel-colombia-sa-esp |
+| EPM (#2, Merco #5) via SOMOS (consumer credit arm) | Líder Operación Digital y Servicios (Medellín, undated); Especialista Senior Canales Digitales y Automatización (Medellín, ~late Nov 2026, COP 8.45M, seen in a snippet only). | Medium | https://somos.somosgrupoepm.com/trabaja_con_nosotros |
+| Terpel (#3) | Analista de proyectos ágil (Bogotá, 12 Nov 2026, 2-3 yrs, too junior). "Tecnología y Transformación Digital" category has no vacancies. | Low | https://trabajos.terpel.com/ |
+| Ecopetrol (#1, Merco #2) | One admin requisition (Tibú) and apprenticeships; contractor roles only on job boards. | None | https://jobs.ecopetrol.com.co/ |
+| ISA (#12) incl. XM, Internexa, Transelca | Every Colombian unit page shows no vacancies; Magneto lists five analyst/engineering roles. | None | https://jobs.isa.co/ |
+| Grupo Energía Bogotá (#23) | Monitoring and compliance professionals only; the "Gerente Tecnologías Digitales" posting has expired. | None | |
+| Grupo Argos (#15, Merco #9), Cementos Argos (#43, Merco #17), Celsia (#37, #39) | Portal blocked bots; LinkedIn shows only a maintenance lead (Medellín, 1 Dec). A Summa Product Owner role closed in 2025. | None | https://jobs.grupoargos.com/ |
+| Promigas (#25), Reficar (#5), Drummond (#24), Cerrejón (#45), Frontera (#54), Afinia (#35), Air-e, Corona, Tecnoglass, Carvajal (#60) | No product or digital-transformation roles found; Carvajal's GenAI engineer role (Cali, Jun 2026) is closed. | None | |
 
 ### 5f. Other top-100 companies (health, pharma, agro, construction, services)
 
@@ -252,10 +261,10 @@ Fix the LinkedIn feed:
 Where the market is for you, based on this scan:
 
 - The Bogotá product-management market that fits a 6-year AI/fintech PM is concentrated in fintechs and payment networks (Bold, Addi, Nu, Credibanco, Redeban, Mastercard, Visa, Clara, BBVA), SaaS (Alegra, Siigo, Masiv, TP) and the digital arms of three retailers (Sodimac, Cencosud, Falabella).
-- The industrial top 20 by revenue (oil, gas, utilities, mining) rarely posts product roles in Bogotá, and when it does the roles sit in Medellín. Do not spend application time there unless you want to relocate.
+- The industrial top 20 by revenue (oil, gas, utilities, mining) has no product-manager openings right now. The two digital leads that exist (Enel in Bogotá, SOMOS Grupo EPM in Medellín) are IT-solutions roles, and EPM's sit in Medellín. Do not spend application time there unless you want to relocate or move toward IT leadership.
 - Of the Merco Talento top 20 employers, only Bancolombia, Sura, Mercado Libre, Bavaria, Compensar and Nutresa have anything product-shaped open now, and only Compensar is both current and in Bogotá.
 
-Follow-ups this session could do next, if you want them: open the LinkedIn job search pages for a live PM/PO listing count (a bulk search was blocked by the permission system this time), re-run the energy/industry scan with the company portals allowed, and verify the open status of the roles marked "not shown" or "old" above.
+Follow-ups this session could do next, if you want them: open the LinkedIn job search pages for a live PM/PO listing count (a bulk search was blocked by the permission system this time), and verify the open status of the roles marked "not shown" or "old" above.
 
 ## Sources
 
