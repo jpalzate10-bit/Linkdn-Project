@@ -220,7 +220,19 @@ Add to this the LinkedIn-recommended roles rated High in section 3b: Mastercard 
 
 The agent assigned to this sector stopped at a permission prompt and did not finish. A direct check from this session of the Elempleo and Magneto pages for Grupo Energía Bogotá, Vanti, Isagen, ISA and Terpel found only finance, compliance, maintenance, marketing and field roles, nothing in product or digital transformation. Ecopetrol, EPM, ISA, Enel, Grupo Argos, Celsia, Cementos Argos and Promigas publish on their own portals, which this session's network could not open, so they are unverified rather than empty. In past years these companies have posted "Líder de Transformación Digital", "Product Owner" and "Gerente de Producto Digital" roles, mostly in Medellín (EPM, Argos, Celsia, ISA) rather than Bogotá.
 
-Companies in the top 50 with no plausible product role for this profile and not scanned further: Reficar, Cenit, Ocensa, Drummond, Chevron, Cerrejón, Primax, Biomax, Distracom, Kopps Commercial, Grupo Bios, Colanta, Metro Línea 1, Cruz Verde, Indega, Afinia, Mutual Ser, Celsia S.A. holding.
+Companies in the top 50 with no plausible product role for this profile and not scanned further: Reficar, Drummond, Chevron, Cerrejón, Biomax, Distracom, Kopps Commercial, Metro Línea 1, Indega, Afinia, Mutual Ser, Celsia S.A. holding. Cenit, Ocensa, Primax, Grupo Bios, Colanta and Cruz Verde were checked and are in 5f.
+
+### 5f. Other top-100 companies (health, pharma, agro, construction, services)
+
+Checked on Magneto and Elempleo only; company careers sites and LinkedIn were not reachable for this pass, so Teleperformance's corporate and AI roles (normally on jobs.teleperformance.com) are a known gap.
+
+| Company (rank) | What is open | Fit | Notes |
+|---|---|---|---|
+| Teleperformance / TP (#90) | 35 live Magneto postings, all agent roles (bilingual support, sales, banking retention). The TP.ai Operate Product Owner appears only on LinkedIn (section 3b). | High via LinkedIn only | https://www.magneto365.com/co/trabajos/buscar/tp |
+| Grupo Bios (#30) | Jefe de Soluciones TI (Envigado, 3 Dec, closes 12 Dec; ERP/CRM/automation, digital-transformation bridge role); Analista Revenue Management (Envigado, 13 Nov; pricing, economist profile welcomed, analyst level). | Medium | https://www.magneto365.com/co/empleos/jefe-de-soluciones-ti-1163935 |
+| Vanti (#44) | Profesional Sr de Marketing Digital (Bogotá, 7 Dec; digital channels, Vtex, analytics, but a paid-media role). | Medium-Low | https://www.magneto365.com/co/empleos/profesional-sr-de-marketing-digital-1169483 |
+| Isagen (#41) | Magneto profile live, zero vacancies. | None | |
+| Salud Total (#21), Famisanar (#42), Cruz Verde (#32), Colanta (#46), Tecnoquímicas (#57), Copidrogas, PriceSmart (#83), Amarilo, Renault Sofasa, Crepes & Waffles (Merco #16), Primax (#18), Cenit (#19), Ocensa (#31) | Only sales, field, plant, construction or temp-agency postings, or nothing at all on the reachable boards. | None | |
 
 ## 6. Recommendations
 
